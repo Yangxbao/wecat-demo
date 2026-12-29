@@ -2,7 +2,7 @@
 
 **WeCAT**　浏览器小游戏合集。每款游戏独立封装在一个 HTML 文件里，可以在线游玩，也可以下载后用浏览器打开。
 
-[在线游玩](https://yangxbao.github.io/wecat-demo/)　·　[游戏目录](#-游戏目录)　·　[使用](#-使用说明)
+[在线游玩](https://yangxbao.github.io/wecat-demo/)　·　[游戏目录](#️-游戏目录)　·　[使用](#-使用说明)
 
 ## 🕹️ 游戏目录
 

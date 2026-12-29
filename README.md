@@ -1,22 +1,8 @@
-# 🎮 WeCAT 演示 - HTML 小游戏 Demo 合集
+<img src=".github/cover.svg" width="100%" alt="WeCAT — HTML  /  CSS  /  JavaScript" />
 
-<div align="center">
+**WeCAT**　浏览器小游戏合集。每款游戏独立封装在一个 HTML 文件里，可以在线游玩，也可以下载后用浏览器打开。
 
-**一系列开箱即玩的网页小游戏 Demo** —— 无需安装、无需构建，点开链接即可游玩 🚀
-
-[![在线体验](https://img.shields.io/badge/🎮_在线体验-GitHub_Pages-58a6ff?style=for-the-badge)](https://yangxbao.github.io/wecat-demo/)
-[![License](https://img.shields.io/badge/📜_License-MIT-3fb950?style=for-the-badge)](./LICENSE)
-[![Language](https://img.shields.io/badge/🧩_技术-纯前端_HTML-e3b341?style=for-the-badge)](#-目录结构)
-
-</div>
-
----
-
-## 📖 项目简介
-
-**WeCAT 演示** 是一个纯前端 HTML 小游戏 Demo 合集，收录了多个独立完整的网页小游戏与界面演示。所有游戏均为**单文件实现**（HTML + CSS + JavaScript 内嵌），零依赖、零构建，可直接部署在 GitHub Pages 上在线游玩，也可以下载后在本地直接打开。
-
-适合用于：🎉 休闲娱乐、📚 前端学习参考、🎮 小游戏原型借鉴。
+[在线游玩](https://yangxbao.github.io/wecat-demo/)　·　[游戏目录](#-游戏目录)　·　[使用](#-使用说明)
 
 ## 🕹️ 游戏目录
 
@@ -78,21 +64,6 @@ npx serve .                       # Node.js
 ```
 
 > 💡 「抓大鹅」需要加载 `p/` 目录下的图片资源，请务必使用本地服务器方式打开。
-
-## 📸 截图展示
-
-> 🚧 截图陆续补充中，敬请期待……
-
-<!-- 📷 截图预留区：截好游戏画面后，保存到 docs/screenshots/ 目录（文件名见下），
-     然后删除本注释即可自动显示。
-
-| ✈️ 雷霆1942 | 🐟 深海进化 |
-|:---:|:---:|
-| ![雷霆1942](docs/screenshots/thunder-1942.png) | ![深海进化](docs/screenshots/fish-evolution.png) |
-| **⛏️ 摸金突围** | **🦢 抓大鹅** |
-| ![摸金突围](docs/screenshots/loot-raid.png) | ![抓大鹅](docs/screenshots/catch-goose.png) |
-
--->
 
 
 ## 🛠️ 技术栈
